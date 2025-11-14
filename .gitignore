@@ -1,0 +1,40 @@
+# Node modules
+node_modules/
+
+# npm debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files
+.env
+.env.local
+
+# Gulp/Sass caches and build outputs
+.sass-cache/
+.cache/
+assets/css/*.map
+
+# Build folders
+dist/
+build/
+
+# IDE/editor folders
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Misc
+*.bak
+*.tmp
+
+# Optional: lockfiles (uncomment if you don't want to commit lockfiles)
+# package-lock.json
+# yarn.lock
